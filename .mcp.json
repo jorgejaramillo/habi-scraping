@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "habi-scraping": {
+      "command": "npx",
+      "args": ["-y", "tsx", "src/server.ts"],
+      "env": {
+        "CF_ACCOUNT_ID": "${CF_ACCOUNT_ID}",
+        "CF_API_TOKEN": "${CF_API_TOKEN}"
+      }
+    }
+  }
+}
